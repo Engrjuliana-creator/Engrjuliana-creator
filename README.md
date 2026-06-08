@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Chisom Juliana Agomoh 👋
 
-<!--
-**Engrjuliana-creator/Engrjuliana-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Cloud Computing Graduate
 
-Here are some ideas to get you started:
+☁️ Aspiring Cloud & DevOps Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently Learning and Building With
+
+- AWS
+- Linux
+- Git & GitHub
+- Docker
+- CI/CD
+
+## 🚀 My Goal
+
+To build practical cloud solutions and grow into a Cloud/DevOps Engineer.
+
+## 📫 Connect With Me
+
+- LinkedIn: www.linkedin.com/in/chisom-juliana-agomoh
+- Email: micheajuliana@gmail.com
+
+## 🎯 Current Focus
+
+- Building cloud projects
+- Learning DevOps practices
+- Growing my GitHub portfolio
